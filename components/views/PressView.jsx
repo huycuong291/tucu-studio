@@ -180,7 +180,7 @@ export default function PressView({ lang = "vi" }) {
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
               gap: 22,
               alignItems: "stretch",
             }}
@@ -260,7 +260,7 @@ export default function PressView({ lang = "vi" }) {
               <div
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+                  gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))",
                   gap: 14,
                 }}
               >
@@ -386,7 +386,7 @@ export default function PressView({ lang = "vi" }) {
       {/* 03 / SONIC SIGNATURE AUDIO */}
       <section className="section section-divider" id="audio">
         <div className="container">
-          <div className="spec-card" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 24, alignItems: "center" }}>
+          <div className="spec-card" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 260px), 1fr))", gap: 24, alignItems: "center" }}>
             <div>
               <span className="eyebrow">03 / SONIC SIGNATURE</span>
               <h2 className="section-title" style={{ fontSize: "1.55rem", marginTop: 8 }}>
@@ -440,7 +440,7 @@ export default function PressView({ lang = "vi" }) {
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 260px), 1fr))",
               gap: 20,
             }}
           >

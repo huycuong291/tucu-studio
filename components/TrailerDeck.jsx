@@ -87,10 +87,10 @@ export default function TrailerDeck({ trailers = [], lang = "vi", standaloneSect
       className="trailer-deck"
       style={
         ordered.length === 1
-          ? { gridTemplateColumns: "1fr" }
+          ? { gridTemplateColumns: "minmax(0, 1fr)" }
           : hasTwoMixed
             ? undefined
-            : { gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))" }
+            : { gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))" }
       }
     >
       {ordered.map((t, idx) => (
