@@ -1,0 +1,32 @@
+{
+  "name": "tucu-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TuCu Studio — website giới thiệu các game của studio.",
+  "scripts": {
+    "dev": "node scripts/validate-content.mjs && next dev -p 3100",
+    "validate": "node scripts/validate-content.mjs",
+    "og": "node scripts/build-og.mjs",
+    "new:game": "node scripts/new-game.mjs",
+    "prebuild": "node scripts/validate-content.mjs && node scripts/build-og.mjs",
+    "build": "next build",
+    "preview": "node scripts/serve-out.mjs",
+    "import:partypad": "node scripts/import-partypad.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.2.5",
+    "@fontsource/unbounded": "^5.2.5",
+    "marked": "^15.0.7",
+    "next": "15.5.29",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "potrace": "^2.1.8"
+  }
+}

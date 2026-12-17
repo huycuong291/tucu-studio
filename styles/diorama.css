@@ -1,0 +1,212 @@
+/* CSS-3D Volumetric Gaming Diorama Cards (Zero WebGL overhead) */
+
+.diorama-stage {
+  perspective: 960px;
+}
+
+.diorama-card {
+  --rx: 0deg;
+  --ry: 0deg;
+  --mx: 50%;
+  --my: 35%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: var(--r-lg);
+  background: linear-gradient(165deg, var(--surface-2), #0c0c12 72%);
+  border: 1px solid color-mix(in srgb, var(--game-accent) 28%, rgba(255, 255, 255, 0.09));
+  box-shadow:
+    0 6px 0 0 #07070b,
+    0 22px 46px -16px rgba(0, 0, 0, 0.85),
+    0 1px 0 0 rgba(255, 255, 255, 0.14) inset;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transition:
+    transform 240ms var(--ease-spring),
+    border-color 240ms var(--ease-spring),
+    box-shadow 240ms var(--ease-spring);
+  will-change: transform;
+}
+
+.diorama-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background: radial-gradient(
+    420px circle at var(--mx) var(--my),
+    color-mix(in srgb, var(--game-accent) 32%, transparent),
+    transparent 65%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 260ms var(--ease-spring);
+}
+
+.diorama-card:hover,
+.diorama-card:focus-within {
+  border-color: color-mix(in srgb, var(--game-accent) 72%, #ffffff);
+  box-shadow:
+    0 8px 0 0 color-mix(in srgb, var(--game-accent) 24%, #08080d),
+    0 28px 56px -14px color-mix(in srgb, var(--game-accent) 34%, rgba(0, 0, 0, 0.92)),
+    0 1px 0 0 rgba(255, 255, 255, 0.34) inset;
+}
+
+.diorama-card:hover::before,
+.diorama-card:focus-within::before {
+  opacity: 1;
+}
+
+.diorama-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin: 10px 10px 0;
+  border-radius: calc(var(--r-lg) - 8px);
+  overflow: hidden;
+  background: #09090e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transform: translateZ(16px);
+}
+
+.diorama-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 520ms var(--ease-spring);
+}
+.diorama-card:hover .diorama-media img {
+  transform: scale(1.045);
+}
+
+.diorama-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(5, 5, 8, 0.05) 35%, rgba(5, 5, 10, 0.78) 100%),
+    radial-gradient(260px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.16), transparent 70%);
+  pointer-events: none;
+}
+
+.diorama-badges {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  transform: translateZ(26px);
+}
+
+.diorama-players-chip {
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--white);
+  background: rgba(8, 8, 12, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+}
+
+.diorama-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 20px 20px;
+  transform: translateZ(24px);
+}
+
+.diorama-genre-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.diorama-genre {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--game-accent) 78%, #ffffff);
+}
+
+.diorama-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.24rem;
+  font-weight: 800;
+  line-height: 1.22;
+  color: var(--white);
+}
+
+.diorama-tagline {
+  margin: 8px 0 0;
+  font-size: 0.91rem;
+  color: var(--muted);
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.diorama-meta {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.diorama-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.diorama-actions {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.diorama-actions .btn {
+  flex: 1 1 auto;
+}
+
+/* Compact Arcade Card variant for 16 Playable Sub-Games */
+.arcade-card .diorama-title {
+  font-size: 1.05rem;
+}
+.arcade-card .diorama-body {
+  padding: 14px 16px 16px;
+}
+.arcade-card .diorama-tagline {
+  font-size: 0.85rem;
+  -webkit-line-clamp: 2;
+}
+.arcade-highlights {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.arcade-hl-pill {
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #d6d6e4;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}

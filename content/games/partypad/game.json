@@ -1,0 +1,809 @@
+{
+  "$schema": "../../game.schema.json",
+  "status": "released",
+  "featured": true,
+  "order": 1,
+  "accent": "#7c6cff",
+  "accent2": "#14b8a6",
+  "genres": [
+    "party",
+    "multiplayer",
+    "family"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "players": "1–15",
+  "releaseDate": "2026-12-01",
+  "links": {
+    "play": "https://partypad.fun",
+    "android": "",
+    "ios": "",
+    "steam": "",
+    "itch": ""
+  },
+  "media": {
+    "cover": "media/cover.webp",
+    "keyArt": "media/key-art.webp",
+    "screenshots": [
+      {
+        "src": "media/shots/minigame-spark-rush-tv.jpg",
+        "vi": "Bắt nhịp ánh sao",
+        "en": "Spark Rush"
+      },
+      {
+        "src": "media/shots/cards-scenery-tv-day.jpg",
+        "vi": "Sạch Tay 3D",
+        "en": "Clean Hands 3D"
+      },
+      {
+        "src": "media/shots/minigame-tide-fishing-tv.jpg",
+        "vi": "Câu cá thủy triều",
+        "en": "Tide Fishing"
+      },
+      {
+        "src": "media/shots/minigame-rhythm-hop-tv.jpg",
+        "vi": "Bước nhịp cầu vồng",
+        "en": "Rainbow Rhythm Hop"
+      },
+      {
+        "src": "media/shots/minigame-oar-race-tv.jpg",
+        "vi": "Chèo nước rút",
+        "en": "Oar Sprint"
+      },
+      {
+        "src": "media/shots/liars-first-person-desktop.jpg",
+        "vi": "Quán Nói Dối",
+        "en": "Liar's Tavern"
+      }
+    ],
+    "trailers": [
+      {
+        "file": "media/trailer-partypad.mp4",
+        "poster": "media/trailer-partypad.webp",
+        "orientation": "portrait",
+        "vi": "Giới thiệu PartyPad",
+        "en": "PartyPad overview"
+      },
+      {
+        "file": "media/trailer-miner.mp4",
+        "poster": "media/trailer-miner.webp",
+        "orientation": "landscape",
+        "vi": "Đào Vàng Đại Chiến 3D",
+        "en": "Gold Miner Duel 3D"
+      }
+    ]
+  },
+  "vi": {
+    "title": "PartyPad",
+    "tagline": "Party game 3D cho cả nhóm. Điện thoại chính là tay cầm.",
+    "summary": "Mở PartyPad trên TV hoặc laptop, cả nhóm quét mã QR và chơi ngay. Không cần tải app, không cần tay cầm. 16 game 3D từ đua thuyền, mini-golf, đào vàng tới Ma Sói có AI quản trò.",
+    "highlights": [
+      {
+        "title": "Không cần tay cầm",
+        "text": "Mỗi người dùng điện thoại của mình làm tay cầm, có rung và nút bấm như máy chơi game."
+      },
+      {
+        "title": "TV hoặc chỉ điện thoại",
+        "text": "Có màn hình lớn thì chiếu lên TV. Không có thì chơi trọn vẹn ngay trên điện thoại."
+      },
+      {
+        "title": "16 game, 24 linh vật",
+        "text": "Từ party board 46 minigame, mini-golf 52 hố tới Ma Sói và bài lá. Ai cũng tìm được trò hợp."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Game",
+        "value": "16"
+      },
+      {
+        "label": "Minigame",
+        "value": "46"
+      },
+      {
+        "label": "Linh vật 3D",
+        "value": "24"
+      },
+      {
+        "label": "Người chơi",
+        "value": "1–15"
+      }
+    ]
+  },
+  "en": {
+    "title": "PartyPad",
+    "tagline": "3D party games for the whole group. Your phone is the controller.",
+    "summary": "Open PartyPad on a TV or laptop, everyone scans the QR code and plays instantly. No app download and no controllers. 16 3D games from boat races, mini-golf and gold mining to Werewolf with an AI host.",
+    "highlights": [
+      {
+        "title": "No controllers needed",
+        "text": "Every player uses their own phone as a gamepad, complete with buttons and haptics."
+      },
+      {
+        "title": "TV or phones only",
+        "text": "Cast the shared board to a big screen, or play the whole game on phones alone."
+      },
+      {
+        "title": "16 games, 24 mascots",
+        "text": "A party board with 46 minigames, 52-hole mini-golf, Werewolf, card games and more."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Games",
+        "value": "16"
+      },
+      {
+        "label": "Minigames",
+        "value": "46"
+      },
+      {
+        "label": "3D mascots",
+        "value": "24"
+      },
+      {
+        "label": "Players",
+        "value": "1–15"
+      }
+    ]
+  },
+  "subGames": [
+    {
+      "key": "party",
+      "accent": "#14b8a6",
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "categories": [
+        "action",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/party.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/party",
+        "phone": "https://partypad.fun/party"
+      },
+      "vi": {
+        "name": "Đảo Náo Loạn",
+        "genre": "Cờ tỷ phú & Minigame 3D",
+        "pace": "10–25 phút",
+        "body": "Tung xúc xắc khám phá đảo, kiếm xu trong minigame 3D cuối mỗi vòng và mở rương tìm Cúp Vàng.",
+        "highlights": [
+          "Xúc xắc chạy đảo",
+          "Vật phẩm phá đám",
+          "Đấu minigame 3D"
+        ],
+        "players": "1–8 máy"
+      },
+      "en": {
+        "name": "Chaos Island",
+        "genre": "3D Board & Minigames",
+        "pace": "10–25 min",
+        "body": "Roll the dice, explore the island and open chests for trophies. Earn coins in a 3D minigame at the end of each round.",
+        "highlights": [
+          "Roll & explore",
+          "Use items",
+          "Play 3D minigames"
+        ],
+        "players": "1–8 phones"
+      }
+    },
+    {
+      "key": "werewolf",
+      "accent": "#f97316",
+      "minPlayers": 5,
+      "maxPlayers": 15,
+      "categories": [
+        "mind",
+        "family"
+      ],
+      "cover": "media/games/werewolf.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/werewolf",
+        "phone": "https://partypad.fun/play?create=werewolf"
+      },
+      "vi": {
+        "name": "Ma Sói",
+        "genre": "Ẩn vai & Suy luận",
+        "pace": "AI Quản Trò",
+        "body": "Nhận vai bí mật trên điện thoại. Đêm đến, Sói đi săn và Tiên Tri soi bài. Ban ngày, cả làng tranh luận tìm Sói.",
+        "highlights": [
+          "Đêm hành động mật",
+          "Sáng tranh biện",
+          "Máy tự dẫn chuyện"
+        ],
+        "players": "5–15 máy"
+      },
+      "en": {
+        "name": "Werewolf",
+        "genre": "Hidden Roles & Deduction",
+        "pace": "Auto host",
+        "body": "Check your secret role on your phone. Act at night and debate by day while the game runs the village.",
+        "highlights": [
+          "Secret actions",
+          "Village debate",
+          "Auto narration"
+        ],
+        "players": "5–15 phones"
+      }
+    },
+    {
+      "key": "golf",
+      "accent": "#16a34a",
+      "minPlayers": 1,
+      "maxPlayers": 10,
+      "categories": [
+        "action",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/golf.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/golf",
+        "phone": "https://partypad.fun/play?create=golf"
+      },
+      "vi": {
+        "name": "Gậy Gôn Đảo Xanh",
+        "genre": "Mini-Golf 3D",
+        "pace": "52 hố · 11 vùng",
+        "body": "Mượn dòng nước để đánh bóng vòng qua cọc, canh vỏ sò phóng bóng qua vịnh hoặc húc bạn bè trong chế độ Đại Náo.",
+        "highlights": [
+          "52 hố · 11 vùng",
+          "Ray vượt vực",
+          "Húc bóng Đại Náo"
+        ],
+        "players": "1–10 máy"
+      },
+      "en": {
+        "name": "Island Mini-Golf",
+        "genre": "3D Mini-Golf",
+        "pace": "52 holes · 11 regions",
+        "body": "Bend shots on changing currents, launch across the bay on seashells or bump friends off course.",
+        "highlights": [
+          "11 regions",
+          "Sky rails",
+          "Bump rivals"
+        ],
+        "players": "1–10 phones"
+      }
+    },
+    {
+      "key": "climb",
+      "accent": "#0284c7",
+      "minPlayers": 1,
+      "maxPlayers": 12,
+      "categories": [
+        "action",
+        "duo",
+        "quick"
+      ],
+      "cover": "media/games/climb.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/climb",
+        "phone": "https://partypad.fun/play?create=climb"
+      },
+      "vi": {
+        "name": "Đỉnh Trời Mây",
+        "genre": "Parkour Leo trèo 3D",
+        "pace": "Đua đỉnh 800m",
+        "body": "Nhảy qua tách trà và bánh răng khổng lồ giữa trời. Phóng móc đu dây, đón luồng gió và chinh phục đỉnh cao 800 m.",
+        "highlights": [
+          "Phóng móc đu dây",
+          "Cưỡi gió nâng",
+          "Chạm đỉnh 800m"
+        ],
+        "players": "1–12 máy"
+      },
+      "en": {
+        "name": "Sky Summit",
+        "genre": "3D Tower Parkour",
+        "pace": "800 m race",
+        "body": "Jump across floating teacups and giant gears. Swing over gaps and ride the wind to the summit.",
+        "highlights": [
+          "Grapple & swing",
+          "Ride the wind",
+          "Climb 800 m"
+        ],
+        "players": "1–12 phones"
+      }
+    },
+    {
+      "key": "trivia",
+      "accent": "#d97706",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "categories": [
+        "mind",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/trivia.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/trivia",
+        "phone": "https://partypad.fun/play?create=trivia"
+      },
+      "vi": {
+        "name": "Đấu Trí Độc Bản",
+        "genre": "Đố vui Né trùng",
+        "pace": "250+ Câu & Bộ Đề",
+        "body": "Chọn đáp án đúng mà không ai khác chọn. Ai trả lời trùng sẽ mất tim. Thử sức với các chủ đề đời sống, văn sử và tiếng Anh.",
+        "highlights": [
+          "Đúng & Không trùng",
+          "Học Tiếng Anh · Văn Sử",
+          "Cược Quán Quân"
+        ],
+        "players": "2–10 máy"
+      },
+      "en": {
+        "name": "Unique Trivia",
+        "genre": "No-Duplicate Quiz",
+        "pace": "250+ questions",
+        "body": "Give a correct answer that nobody else picks. Matching answers cost a heart. Try history, literature or English.",
+        "highlights": [
+          "Unique answers",
+          "Language & history",
+          "Champion bets"
+        ],
+        "players": "2–10 phones"
+      }
+    },
+    {
+      "key": "coop",
+      "accent": "#9333ea",
+      "minPlayers": 2,
+      "maxPlayers": 10,
+      "categories": [
+        "action",
+        "duo",
+        "family"
+      ],
+      "cover": "media/games/coop.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/coop",
+        "phone": "https://partypad.fun/play?create=coop"
+      },
+      "vi": {
+        "name": "Công Viên Hiệp Lực",
+        "genre": "Phối hợp Giải đố 3D",
+        "pace": "56 ải đồng đội",
+        "body": "Cõng nhau leo cao, chia đội nạp điện, nhảy cùng nhịp và bay giữa các đảo trăng. Thu đủ chìa để mở cổng cho cả đội.",
+        "highlights": [
+          "Cõng nhau leo cao",
+          "Nhảy đồng nhịp",
+          "Mở cổng 56 ải"
+        ],
+        "players": "2–10 máy"
+      },
+      "en": {
+        "name": "Co-op Park",
+        "genre": "Team Puzzle Platformer",
+        "pace": "56 levels",
+        "body": "Stack up, split across power pads, drum in unison and soar between moon islands. Collect the keys so everyone can escape.",
+        "highlights": [
+          "Stack up",
+          "Jump in sync",
+          "Unlock 56 levels"
+        ],
+        "players": "2–10 phones"
+      }
+    },
+    {
+      "key": "cards",
+      "accent": "#e11d48",
+      "minPlayers": 2,
+      "maxPlayers": 8,
+      "categories": [
+        "cards",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/cards.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/cards",
+        "phone": "https://partypad.fun/play?create=cards"
+      },
+      "vi": {
+        "name": "Sạch Tay",
+        "genre": "Xả bài & Chồng phạt",
+        "pace": "Nhịp siêu tốc",
+        "body": "Đánh lá cùng màu hoặc cùng số để hết bài trước. Chồng các lá +2, +4 và +10 để chuyển lượt rút phạt sang người kế tiếp.",
+        "highlights": [
+          "Đánh cùng màu / số",
+          "Chồng phạt +10",
+          "Chế độ Ngày & Đêm"
+        ],
+        "players": "2–8 máy"
+      },
+      "en": {
+        "name": "Clean Hands",
+        "genre": "Tactical Color Cards",
+        "pace": "Fast rounds",
+        "body": "Match the color or number to clear your hand. Stack +2, +4 and +10 cards to pass the penalty along.",
+        "highlights": [
+          "Match color or number",
+          "Stack penalties",
+          "Day & Night"
+        ],
+        "players": "2–8 phones"
+      }
+    },
+    {
+      "key": "liars",
+      "accent": "#059669",
+      "minPlayers": 2,
+      "maxPlayers": 6,
+      "categories": [
+        "mind",
+        "cards",
+        "duo",
+        "quick"
+      ],
+      "cover": "media/games/liars.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/liars",
+        "phone": "https://partypad.fun/play?create=liars"
+      },
+      "vi": {
+        "name": "Quán Nói Dối",
+        "genre": "Đấu trí & Cò quay",
+        "pace": "Căng não tột độ",
+        "body": "Úp bài rồi hô tên lá hoặc đoán số xúc xắc trong cốc. Nếu nghi đối thủ nói dối, hãy chọn Vạch mặt để kiểm chứng.",
+        "highlights": [
+          "Úp bài hô khống",
+          "Bấm Vạch Mặt!",
+          "Cò quay 6 viên"
+        ],
+        "players": "2–6 máy"
+      },
+      "en": {
+        "name": "Liar's Tavern",
+        "genre": "Bluffing & Roulette",
+        "pace": "High stakes",
+        "body": "Play face down or bluff about the dice in your cup. Call a bluff if you dare and see who survives the round.",
+        "highlights": [
+          "Bluff",
+          "Call a bluff",
+          "Roulette"
+        ],
+        "players": "2–6 phones"
+      }
+    },
+    {
+      "key": "kart",
+      "accent": "#06b6d4",
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "categories": [
+        "action",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/kart.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/kart",
+        "phone": "https://partypad.fun/play?create=kart"
+      },
+      "vi": {
+        "name": "Đua Phản Lực Mini",
+        "genre": "Đua Xe & Thuyền Phản Lực 3D",
+        "pace": "3 vòng · Drift & Phá đám",
+        "body": "Xe và thuyền tự tăng ga quanh đường đua khép kín 3D. Nghiêng máy hoặc gạt cần để Drift tích lửa, bắn vỏ ốc truy đuổi, giật sét thu nhỏ và phun mực lên màn hình đối thủ.",
+        "highlights": [
+          "Drift 3 tầng tích lửa",
+          "Nghiêng máy hoặc gạt cần",
+          "Phun mực lau màn hình"
+        ],
+        "players": "1–8 máy"
+      },
+      "en": {
+        "name": "Mini Jet Racers",
+        "genre": "3D Kart & Jet-Boat Racing",
+        "pace": "3 laps · Drift & Items",
+        "body": "Auto-accelerate around 3D circuits. Tilt your phone or steer to drift-boost, fire homing shells, call shrink lightning and splat ink across rival phone screens.",
+        "highlights": [
+          "3-tier drift turbo",
+          "Tilt or stick steering",
+          "Wipeable ink splats"
+        ],
+        "players": "1–8 phones"
+      }
+    },
+    {
+      "key": "kitchen",
+      "accent": "#ea580c",
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "categories": [
+        "action",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/kitchen.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/kitchen",
+        "phone": "https://partypad.fun/play?create=kitchen"
+      },
+      "vi": {
+        "name": "Bếp Náo Loạn 3D",
+        "genre": "Phối hợp Nấu ăn & Đấu đội 3D",
+        "pace": "Co-op hoặc Đấu 2 đội",
+        "body": "Đội mũ bếp chạy trên tàu hải tặc nghiêng ngả, băng chuyền đổi chiều và bếp tách đôi. Thái nguyên liệu, canh nồi kẻo cháy, quăng đĩa cho nhau và giao món kịp đơn.",
+        "highlights": [
+          "Thái, nấu & canh cháy",
+          "Quăng đĩa qua bếp tách",
+          "Co-op hoặc Đấu 2 đội"
+        ],
+        "players": "1–8 máy"
+      },
+      "en": {
+        "name": "Chaos Kitchen 3D",
+        "genre": "3D Co-op & Team Cooking",
+        "pace": "Co-op or 2-Team Clash",
+        "body": "Don chef hats across rolling pirate decks, reversing conveyors and split kitchens. Chop ingredients, watch boiling pots, toss plates across gaps and serve orders on time.",
+        "highlights": [
+          "Chop, cook & extinguish",
+          "Toss plates to teammates",
+          "Co-op or 2-Team Versus"
+        ],
+        "players": "1–8 phones"
+      }
+    },
+    {
+      "key": "bomber",
+      "accent": "#dc2626",
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "categories": [
+        "action",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/bomber.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/bomber",
+        "phone": "https://partypad.fun/play?create=bomber"
+      },
+      "vi": {
+        "name": "Đại Chiến Bom & Phi Tiêu",
+        "genre": "Mê cung Đặt Bom & Phi Tiêu 3D",
+        "pace": "2–8 người · Xe Pháo Hồi Sinh",
+        "body": "Ném phi tiêu làm choáng đối thủ rồi đặt bom chặn đường rút. Chỉ bom nổ mới loại được người chơi. Bị loại sớm, bạn có thể dùng bom từ xe pháo để giành lại suất chơi.",
+        "highlights": [
+          "Đặt bom, đá bom & lướt né",
+          "Phi tiêu gây choáng",
+          "Xe Pháo phục thù cướp mạng"
+        ],
+        "players": "1–8 máy"
+      },
+      "en": {
+        "name": "Bomber & Boomerang 3D",
+        "genre": "3D Maze Bombs & Boomerangs",
+        "pace": "2–8 players · Revenge Carts",
+        "body": "Stun rivals with a returning blade and block their escape with a bomb. Only bomb blasts score knockouts. If you’re out early, land a bomb KO from the Revenge Cart to get back in.",
+        "highlights": [
+          "Place, kick bombs & dash",
+          "Stun with returning blades",
+          "Revenge Cart tag-in revival"
+        ],
+        "players": "1–8 phones"
+      }
+    },
+    {
+      "key": "miner",
+      "accent": "#eab308",
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "categories": [
+        "action",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/miner.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/miner",
+        "phone": "https://partypad.fun/play?create=miner"
+      },
+      "vi": {
+        "name": "Đào Vàng Đại Chiến 3D",
+        "genre": "Gắp Vàng & Cướp Cáp 3D",
+        "pace": "26 tầng mỏ · 1, 2, 3 hoặc 5 tầng mỗi ván",
+        "body": "Thả móc đón xe vàng, né đàn dơi và săn đá quý đang xoay. Tranh vàng trên dây đối thủ, hợp sức kéo đôi hoặc ném TNT cắt cáp. Giữa hai tầng, ghé Shop Ông Chủ Mỏ để nâng cấp dụng cụ!",
+        "highlights": [
+          "Ngoạm cướp vàng giữa dây",
+          "Ném TNT phá đá & cắt cáp",
+          "Shop Ông Chủ Mỏ riêng tư"
+        ],
+        "players": "1–8 máy"
+      },
+      "en": {
+        "name": "Gold Miner Duel 3D",
+        "genre": "3D Claw Mining & Snatch Duel",
+        "pace": "26 mines · 1, 2, 3 or 5 rounds",
+        "body": "Intercept gold carts, dodge bats and catch orbiting gems. Steal a rival’s haul, team up on a heavy load or throw TNT to cut a cable. Visit the Boss Shop between rounds to upgrade your gear!",
+        "highlights": [
+          "Mid-reel gold tug-of-war",
+          "Dual-mode TNT sabotage",
+          "Inter-round Boss Shop"
+        ],
+        "players": "1–8 phones"
+      }
+    },
+    {
+      "key": "ludo",
+      "accent": "#2563eb",
+      "minPlayers": 1,
+      "maxPlayers": 6,
+      "categories": [
+        "mind",
+        "cards",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/ludo.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/ludo",
+        "phone": "https://partypad.fun/play?create=ludo"
+      },
+      "vi": {
+        "name": "Cờ Cá Ngựa Đấu Trường",
+        "genre": "Cờ Cá Ngựa & Bài Phép 3D",
+        "pace": "Tốc Chiến / Kinh Điển",
+        "body": "Chạm hoặc lắc điện thoại để gieo xúc xắc. Đưa ngựa đi một vòng bàn cờ 3D, đá đối thủ về chuồng và leo lên bậc 6 để về đích.",
+        "highlights": [
+          "2–4 ngựa mỗi người",
+          "3 luật đá ngựa",
+          "Bật hoặc tắt bài phép"
+        ],
+        "players": "1–6 máy"
+      },
+      "en": {
+        "name": "Mascot Ludo Arena 3D",
+        "genre": "3D Tactical Ludo & Spells",
+        "pace": "Blitz or Classic",
+        "body": "Tap or shake your phone to roll. Race around the 3D board, kick rivals back to their stables and climb to step 6 to finish.",
+        "highlights": [
+          "2–4 horses per player",
+          "3 kick rules",
+          "Optional spell cards"
+        ],
+        "players": "1–6 phones"
+      }
+    },
+    {
+      "key": "fishing",
+      "accent": "#0891b2",
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "categories": [
+        "action",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/fishing.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/fishing",
+        "phone": "https://partypad.fun/play?create=fishing"
+      },
+      "vi": {
+        "name": "Đảo Câu Cá & Thủy Cung",
+        "genre": "Câu Cá Kỹ Năng & Bộ Sưu Tập 3D",
+        "pace": "8 vùng nước · 48 loài cá",
+        "body": "Ngắm bóng cá thật bơi dưới làn nước trong, đọc nhịp rỉa nhử chờ phao lặn ỤC rồi gạt cần ngược hướng cá quẫy để chinh phục 48 loài cá quý hiếm trong Sổ Tay Bách Khoa Thủy Cung!",
+        "highlights": [
+          "Ngắm bóng cá & vung cổ tay",
+          "Đấu lực căng dây vùng Vàng",
+          "Sưu tầm 48 loài Thủy Cung"
+        ],
+        "players": "1–8 máy"
+      },
+      "en": {
+        "name": "Island Fishing & Aquarium",
+        "genre": "3D Skill Angling & 48-Fish Compendium",
+        "pace": "8 waters · 48 species",
+        "body": "Sight-cast ahead of swimming 3D shadows, hold steady past nibble feints for the plunge, and counter-steer thrashing leviathans to complete your 48-species Hologram Aquarium Compendium!",
+        "highlights": [
+          "Sight-cast & wrist-flick",
+          "Directional tension fight",
+          "48-species Fish Compendium"
+        ],
+        "players": "1–8 phones"
+      }
+    },
+    {
+      "key": "pairs",
+      "accent": "#10b981",
+      "minPlayers": 1,
+      "maxPlayers": 8,
+      "categories": [
+        "mind",
+        "action",
+        "duo",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/pairs.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/pairs",
+        "phone": "https://partypad.fun/play?create=pairs"
+      },
+      "vi": {
+        "name": "Đảo Nối Thú 3D",
+        "genre": "Chạy Sân & Xếp Cặp Thú 3D",
+        "pace": "3–7 ải trượt ô · Co-op & Đấu điểm",
+        "body": "Chọn linh vật 3D yêu thích, dùng tay cầm chạy trên bàn cờ thú 3D để chọn và nối các cặp thú giống nhau bằng tia sét xanh tối đa 2 khúc cua, hoặc Nối Đôi đồng đội ×2 vượt 7 ải trượt trọng lực!",
+        "highlights": [
+          "Điều khiển linh vật nối cặp 3D",
+          "Tia nối ≤ 2 khúc cua & Nối Đôi ×2",
+          "7 ải trượt ô kinh điển"
+        ],
+        "players": "1–8 máy"
+      },
+      "en": {
+        "name": "Critter Link Arena 3D",
+        "genre": "3D Mascot Tile-Linking",
+        "pace": "3–7 gravity stages · Co-op & Versus",
+        "body": "Pick your 3D mascot and dash across a living 3D animal tile plaza! Lock and link matching critters with <=2-corner lightning beams, or synchronize Duo-Links ×2 across 7 classic directional gravity stages!",
+        "highlights": [
+          "Walk your 3D mascot across tiles",
+          "<=2-corner beams & Duo-Link ×2",
+          "7 classic sliding gravity levels"
+        ],
+        "players": "1–8 phones"
+      }
+    },
+    {
+      "key": "disguise",
+      "accent": "#65a30d",
+      "minPlayers": 3,
+      "maxPlayers": 8,
+      "categories": [
+        "mind",
+        "action",
+        "family",
+        "quick"
+      ],
+      "cover": "media/games/disguise.webp",
+      "links": {
+        "tv": "https://partypad.fun/host/disguise",
+        "phone": "https://partypad.fun/play?create=disguise"
+      },
+      "vi": {
+        "name": "Giả Dạng 3D",
+        "genre": "Ẩn Mình Giữa Đàn & Bắn Tỉa",
+        "pace": "1–2 Thợ Săn · Pháo Giấy & Hòm Thư",
+        "body": "Lẫn vào đàn thú, lén ăn uống và trốn đến hết giờ. Nếu làm thợ săn, hãy ném pháo giấy, tìm con vật nhảy trễ và bắn hòm thư để lấy manh mối.",
+        "highlights": [
+          "Ẩn mình giữa 12–15 con vật",
+          "Ném pháo thử phản xạ",
+          "Ăn uống và dò tin hòm thư"
+        ],
+        "players": "3–8 máy"
+      },
+      "en": {
+        "name": "Disguise Herd 3D",
+        "genre": "Hidden-in-Plain-Sight Hunt",
+        "pace": "1–2 Hunters · Reflex Popper & Mailbox",
+        "body": "Blend into the herd, eat, drink and stay hidden until time runs out. Hunters throw poppers to spot late jumps and shoot the mailbox for clues.",
+        "highlights": [
+          "Hide among 12–15 decoys",
+          "Test reflexes with poppers",
+          "Gather supplies and read clues"
+        ],
+        "players": "3–8 phones"
+      }
+    }
+  ]
+}

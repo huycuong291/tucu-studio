@@ -1,0 +1,26 @@
+{
+  "name": "TuCu Studio",
+  "url": "https://tucu.studio",
+  "founded": "2026",
+  "country": "VN",
+  "email": "",
+  "pressEmail": "",
+  "socials": {
+    "facebook": "",
+    "tiktok": "",
+    "youtube": "",
+    "discord": "",
+    "x": "",
+    "instagram": ""
+  },
+  "vi": {
+    "tagline": "Studio làm game để mọi người chơi cùng nhau.",
+    "description": "TuCu Studio là studio game độc lập tại Việt Nam, làm những game 3D vui nhộn để bạn bè và gia đình chơi cùng nhau, mở là chơi ngay trên mọi thiết bị.",
+    "about": "TuCu Studio bắt đầu từ một câu hỏi rất đơn giản: tối nay cả nhóm chơi gì? Chúng tôi tin game hay nhất là game khiến mọi người cùng cười, cùng hét và cùng ngồi lại với nhau. Vì vậy mỗi sản phẩm của TuCu đều được làm để mở là chơi, ai cũng chơi được, và đủ chỉn chu để chơi mãi không chán."
+  },
+  "en": {
+    "tagline": "We make games for playing together.",
+    "description": "TuCu Studio is an independent game studio from Vietnam crafting joyful 3D games that friends and families play together, instantly, on any device.",
+    "about": "TuCu Studio started with a simple question: what should we all play tonight? We believe the best games get everyone laughing, shouting and sitting together. Every TuCu game is built to start instantly, welcome everyone, and stay polished enough to play again and again."
+  }
+}

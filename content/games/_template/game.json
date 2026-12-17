@@ -1,0 +1,56 @@
+{
+  "$schema": "../../game.schema.json",
+  "status": "coming-soon",
+  "featured": false,
+  "order": 99,
+  "accent": "#ffd433",
+  "genres": ["action"],
+  "platforms": ["web"],
+  "players": "1–4",
+  "releaseDate": "2027-06-01",
+  "links": {
+    "play": "",
+    "android": "",
+    "ios": "",
+    "steam": "",
+    "itch": "",
+    "notify": ""
+  },
+  "media": {
+    "cover": "media/cover.webp",
+    "keyArt": "media/key-art.webp",
+    "screenshots": [
+      { "src": "media/shots/01.webp", "vi": "Mô tả ảnh", "en": "Caption" }
+    ],
+    "trailers": [
+      { "youtube": "VIDEO_ID", "orientation": "landscape", "vi": "Trailer ra mắt", "en": "Announcement trailer" }
+    ]
+  },
+  "vi": {
+    "title": "Tên Game",
+    "tagline": "Một câu giới thiệu ngắn, hấp dẫn.",
+    "summary": "2–3 câu mô tả game: chơi gì, chơi với ai, có gì đặc biệt.",
+    "highlights": [
+      { "title": "Điểm nổi bật 1", "text": "Giải thích ngắn." },
+      { "title": "Điểm nổi bật 2", "text": "Giải thích ngắn." },
+      { "title": "Điểm nổi bật 3", "text": "Giải thích ngắn." }
+    ],
+    "facts": [
+      { "label": "Người chơi", "value": "1–4" }
+    ]
+  },
+  "en": {
+    "title": "Game Name",
+    "tagline": "A short, catchy one-liner.",
+    "summary": "2–3 sentences about the game: what you do, who you play with, what makes it special.",
+    "highlights": [
+      { "title": "Highlight 1", "text": "Short explanation." },
+      { "title": "Highlight 2", "text": "Short explanation." },
+      { "title": "Highlight 3", "text": "Short explanation." }
+    ],
+    "facts": [
+      { "label": "Players", "value": "1–4" }
+    ]
+  },
+  "subGames": []
+}

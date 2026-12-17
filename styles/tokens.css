@@ -1,0 +1,61 @@
+:root {
+  /* Official TuCu Studio Brand Palette (derived from logo-official.png) */
+  --ink: #050505;
+  --ink-elev: #0b0b0f;
+  --surface: #111117;
+  --surface-2: #171720;
+  --surface-3: #20202c;
+  --glass: rgba(10, 10, 14, 0.78);
+
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.19);
+  --line-dot: rgba(255, 212, 51, 0.42);
+
+  --white: #ffffff;
+  --text: #f5f5f7;
+  --muted: #a4a4b5;
+  --dim: #6e6e82;
+
+  /* Signature Golden Dot */
+  --dot: #ffd433;
+  --dot-hover: #ffe063;
+  --dot-deep: #e0b200;
+  --dot-ink: #070707;
+  --dot-glow: rgba(255, 212, 51, 0.28);
+  --dot-soft: rgba(255, 212, 51, 0.11);
+
+  /* Semantic Status Hues */
+  --live: #34d399;
+  --early: #38bdf8;
+  --soon: #ffd433;
+  --dev: #a78bfa;
+
+  /* Default per-card accent (overridden inline via --game-accent) */
+  --game-accent: #ffd433;
+  --game-accent-2: #7c6cff;
+
+  /* Typography */
+  --font-display: "Unbounded", "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Radii & Layout */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --r-pill: 999px;
+
+  --container: 1240px;
+  --gutter: clamp(18px, 4vw, 40px);
+  --nav-h: 74px;
+
+  /* Studio Spring Motion */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 340ms;
+  --dur-slow: 640ms;
+
+  /* Elevation */
+  --shadow-card: 0 18px 44px -16px rgba(0, 0, 0, 0.78), 0 2px 0 0 rgba(255, 255, 255, 0.05) inset;
+  --shadow-dot: 0 10px 30px -6px rgba(255, 212, 51, 0.42);
+}

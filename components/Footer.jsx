@@ -1,0 +1,89 @@
+import Link from "next/link";
+import { getGames, getStudio } from "@/lib/content.mjs";
+import { UI, prefixHref } from "@/lib/i18n.mjs";
+
+export default function Footer({ lang = "vi" }) {
+  const copy = UI[lang].footer;
+  const nav = UI[lang].nav;
+  const studio = getStudio();
+  const games = getGames(lang);
+  const socials = Object.entries(studio.socials || {}).filter(([, url]) => Boolean(url));
+  const year = new Date().getFullYear();
+
+  return (
+    <footer className="site-footer">
+      <div className="container">
+        <div className="footer-grid">
+          <div>
+            <Link href={prefixHref(lang, "/")} aria-label="TuCu Studio">
+              <img src="/brand/tucu-logo.svg" alt="TuCu Studio" className="footer-logo" width="196" height="40" />
+            </Link>
+            <p className="footer-tagline">{copy.tagline}</p>
+            {studio.email && (
+              <p className="footer-tagline" style={{ marginTop: 10 }}>
+                <a href={`mailto:${studio.email}`} style={{ color: "var(--dot)" }}>
+                  {studio.email}
+                </a>
+              </p>
+            )}
+          </div>
+
+          <div>
+            <h2 className="footer-col-title">{copy.colGames}</h2>
+            <ul className="footer-list">
+              <li>
+                <Link href={prefixHref(lang, "/games/")}>{copy.allGames}</Link>
+              </li>
+              {games.map((g) => (
+                <li key={g.slug}>
+                  <Link href={prefixHref(lang, `/games/${g.slug}/`)}>{g.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="footer-col-title">{copy.colStudio}</h2>
+            <ul className="footer-list">
+              <li>
+                <Link href={prefixHref(lang, "/news/")}>{nav.news}</Link>
+              </li>
+              <li>
+                <Link href={prefixHref(lang, "/about/")}>{nav.about}</Link>
+              </li>
+              <li>
+                <Link href={prefixHref(lang, "/press/")}>{nav.press}</Link>
+              </li>
+              {socials.map(([key, url]) => (
+                <li key={key}>
+                  <a href={url} target="_blank" rel="noopener noreferrer">
+                    {key[0].toUpperCase() + key.slice(1)}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="footer-col-title">{copy.colLang}</h2>
+            <ul className="footer-list">
+              <li>
+                <Link href="/">Tiếng Việt (VI)</Link>
+              </li>
+              <li>
+                <Link href="/en/">English (EN)</Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <span>
+            © {year} {studio.name}. {copy.rights}
+          </span>
+          <span>{copy.extNotice}</span>
+        </div>
+      </div>
+    </footer>
+  );
+}
