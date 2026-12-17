@@ -37,6 +37,7 @@ export default function Nav({ lang = "vi" }) {
     { href: prefixHref(lang, "/news/"), label: copy.nav.news, match: "/news" },
     { href: prefixHref(lang, "/about/"), label: copy.nav.about, match: "/about" },
     { href: prefixHref(lang, "/press/"), label: copy.nav.press, match: "/press" },
+    { href: prefixHref(lang, "/support/"), label: lang === "en" ? "Support" : "Hỗ trợ", match: "/support" },
   ];
 
   const cleanPath = pathname.startsWith("/en/") ? pathname.slice(3) || "/" : pathname === "/en" ? "/" : pathname;

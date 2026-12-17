@@ -119,6 +119,23 @@ export default function GameDetailView({ game, lang = "vi" }) {
                   {PLATFORM_LABELS[p]?.[lang] || p}
                 </span>
               ))}
+              {game.packageId && (
+                <span className="chip" style={{ color: "var(--dot)", borderColor: "var(--line-dot)" }}>
+                  ID: {game.packageId}
+                </span>
+              )}
+            </div>
+
+            <div style={{ marginTop: 12, display: "flex", flexWrap: "wrap", gap: 14, fontSize: "0.82rem", color: "var(--muted)" }}>
+              <Link href={prefixHref(lang, "/privacy/")} style={{ textDecoration: "underline", textUnderlineOffset: 3 }}>
+                {lang === "en" ? "Privacy Policy" : "Chính sách quyền riêng tư"}
+              </Link>
+              <Link href={prefixHref(lang, "/data-deletion/")} style={{ textDecoration: "underline", textUnderlineOffset: 3 }}>
+                {lang === "en" ? "Delete Account / Data" : "Xóa tài khoản & Dữ liệu"}
+              </Link>
+              <Link href={prefixHref(lang, "/support/")} style={{ textDecoration: "underline", textUnderlineOffset: 3 }}>
+                {lang === "en" ? "Support" : "Hỗ trợ"}
+              </Link>
             </div>
           </div>
         </div>

@@ -1,6 +1,5 @@
 // Generates 1200x630 Open Graph social cards for TuCu Studio and every game.
-// Uses ImageMagick if available; gracefully skips if running in a slim CI image
-// where pre-built OG images are already present.
+// Uses the official 4K Google Play Banner for studio.jpg and stamps official logo on game cards.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -25,22 +24,26 @@ if (!hasMagick()) {
   process.exit(0);
 }
 
+const bannerPng = path.join(root, "public/brand-kit/01-Google-Play/TuCu-Studio-Banner-4096x2304.png");
 const logoPng = path.join(root, "public/brand/tucu-logo.png");
 
-// 1. Studio OG card (1200x630): obsidian background, subtle gold glow, centered official logo.
-execFileSync("magick", [
-  "-size", "1200x630", "xc:#050505",
-  "(", "-size", "1200x630", "radial-gradient:#2a2206-#00000000", ")", "-compose", "screen", "-composite",
-  "-stroke", "#191919", "-strokewidth", "1",
-  "-draw", "line 0,105 1200,105 line 0,525 1200,525 line 120,0 120,630 line 1080,0 1080,630",
-  "-stroke", "none",
-  "-fill", "#ffd433", "-draw", "rectangle 0,622 1200,630",
-  "(", logoPng, "-resize", "740x", ")", "-gravity", "center", "-geometry", "+0-10", "-compose", "over", "-composite",
-  "-strip", "-quality", "88",
-  path.join(ogDir, "studio.jpg"),
-]);
+if (existsSync(bannerPng)) {
+  execFileSync("magick", [
+    bannerPng, "-resize", "1200x630^", "-gravity", "center", "-extent", "1200x630",
+    "-fill", "#ffd433", "-draw", "rectangle 0,622 1200,630",
+    "-strip", "-quality", "88",
+    path.join(ogDir, "studio.jpg"),
+  ]);
+} else {
+  execFileSync("magick", [
+    "-size", "1200x630", "xc:#000000",
+    "(", logoPng, "-resize", "720x", ")", "-gravity", "center", "-compose", "over", "-composite",
+    "-fill", "#ffd433", "-draw", "rectangle 0,622 1200,630",
+    "-strip", "-quality", "88",
+    path.join(ogDir, "studio.jpg"),
+  ]);
+}
 
-// 2. Per-game OG card: game keyArt/cover darkened at edges + TuCu badge in corner.
 const gamesDir = path.join(root, "content/games");
 for (const entry of readdirSync(gamesDir, { withFileTypes: true })) {
   if (!entry.isDirectory() || entry.name.startsWith("_") || entry.name.startsWith(".")) continue;
@@ -56,8 +59,8 @@ for (const entry of readdirSync(gamesDir, { withFileTypes: true })) {
   execFileSync("magick", [
     artPath, "-resize", "1200x630^", "-gravity", "center", "-extent", "1200x630",
     "(", "-size", "1200x630", "gradient:#05050520-#050505ee", ")", "-compose", "over", "-composite",
-    "-fill", "#050505cc", "-draw", "roundrectangle 44,40 314,124 18,18",
-    "(", logoPng, "-resize", "220x", ")", "-gravity", "northwest", "-geometry", "+69+54", "-compose", "over", "-composite",
+    "-fill", "#050505d9", "-draw", "roundrectangle 44,40 318,126 18,18",
+    "(", logoPng, "-resize", "220x", ")", "-gravity", "northwest", "-geometry", "+71+55", "-compose", "over", "-composite",
     "-fill", accent, "-draw", "rectangle 0,620 1200,630",
     "-strip", "-quality", "86",
     path.join(ogGamesDir, `${entry.name}.jpg`),

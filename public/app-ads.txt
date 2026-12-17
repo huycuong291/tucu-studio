@@ -1,0 +1,5 @@
+# TuCu Studio — Authorized Digital Sellers for Mobile Apps (IAB app-ads.txt)
+# Developer: TuCu Studio
+# Contact: huycuong2912001@gmail.com
+# Add authorized ad network lines below when in-app ad monetization (e.g. Google AdMob) is enabled:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

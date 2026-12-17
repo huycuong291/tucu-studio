@@ -5,7 +5,17 @@ export const dynamic = "force-static";
 export default function sitemap() {
   const base = getStudio().url;
   const now = new Date();
-  const staticPaths = ["/", "/games/", "/news/", "/about/", "/press/"];
+  const staticPaths = [
+    "/",
+    "/games/",
+    "/news/",
+    "/about/",
+    "/press/",
+    "/support/",
+    "/privacy/",
+    "/data-deletion/",
+    "/terms/",
+  ];
   const gamePaths = getGameSlugs().map((slug) => `/games/${slug}/`);
   const newsPaths = getNewsSlugs("vi").map((slug) => `/news/${slug}/`);
 

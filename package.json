@@ -25,8 +25,5 @@
   },
   "engines": {
     "node": ">=20"
-  },
-  "devDependencies": {
-    "potrace": "^2.1.8"
   }
 }

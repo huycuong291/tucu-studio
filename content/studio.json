@@ -1,10 +1,12 @@
 {
   "name": "TuCu Studio",
+  "developerName": "TuCu Studio",
   "url": "https://tucu.studio",
   "founded": "2026",
   "country": "VN",
-  "email": "",
-  "pressEmail": "",
+  "email": "huycuong2912001@gmail.com",
+  "pressEmail": "huycuong2912001@gmail.com",
+  "privacyUpdated": "2026-12-17",
   "socials": {
     "facebook": "",
     "tiktok": "",
@@ -13,14 +15,36 @@
     "x": "",
     "instagram": ""
   },
+  "promo4Lang": [
+    {
+      "code": "vi",
+      "label": "Tiếng Việt (vi)",
+      "text": "TuCu Studio làm những tựa game dễ chơi, đầy bất ngờ, khiến bạn vừa chơi xong đã muốn thêm một ván."
+    },
+    {
+      "code": "en-US",
+      "label": "English (en-US)",
+      "text": "TuCu Studio makes games that are easy to pick up and full of surprises. One more round?"
+    },
+    {
+      "code": "ja-JP",
+      "label": "日本語 (ja-JP)",
+      "text": "TuCu Studioは、気軽に遊べて、思わず「もう一回！」と言いたくなる、遊び心あふれるゲームをお届けします。"
+    },
+    {
+      "code": "ko-KR",
+      "label": "한국어 (ko-KR)",
+      "text": "TuCu Studio는 누구나 쉽게 즐길 수 있고, 한 판이 끝나면 또 한 판 하고 싶어지는 게임을 만듭니다."
+    }
+  ],
   "vi": {
-    "tagline": "Studio làm game để mọi người chơi cùng nhau.",
-    "description": "TuCu Studio là studio game độc lập tại Việt Nam, làm những game 3D vui nhộn để bạn bè và gia đình chơi cùng nhau, mở là chơi ngay trên mọi thiết bị.",
-    "about": "TuCu Studio bắt đầu từ một câu hỏi rất đơn giản: tối nay cả nhóm chơi gì? Chúng tôi tin game hay nhất là game khiến mọi người cùng cười, cùng hét và cùng ngồi lại với nhau. Vì vậy mỗi sản phẩm của TuCu đều được làm để mở là chơi, ai cũng chơi được, và đủ chỉn chu để chơi mãi không chán."
+    "tagline": "TuCu Studio làm những tựa game dễ chơi, đầy bất ngờ, khiến bạn vừa chơi xong đã muốn thêm một ván.",
+    "description": "TuCu Studio là nhà phát triển game độc lập tại Việt Nam — làm những tựa game dễ chơi, đầy bất ngờ trên Google Play, iOS và Web, khiến bạn vừa chơi xong đã muốn thêm một ván.",
+    "about": "TuCu Studio làm những tựa game dễ chơi, đầy bất ngờ, khiến bạn vừa chơi xong đã muốn thêm một ván. Bắt đầu từ câu hỏi rất quen thuộc 'tối nay cả nhóm chơi gì?', chúng tôi xây dựng các tựa game trên di động, trình duyệt và màn hình lớn với tiêu chí mở là vào cuộc ngay, thao tác mượt mà và gắn kết bạn bè, gia đình."
   },
   "en": {
-    "tagline": "We make games for playing together.",
-    "description": "TuCu Studio is an independent game studio from Vietnam crafting joyful 3D games that friends and families play together, instantly, on any device.",
-    "about": "TuCu Studio started with a simple question: what should we all play tonight? We believe the best games get everyone laughing, shouting and sitting together. Every TuCu game is built to start instantly, welcome everyone, and stay polished enough to play again and again."
+    "tagline": "TuCu Studio makes games that are easy to pick up and full of surprises. One more round?",
+    "description": "TuCu Studio is an independent game developer from Vietnam making games for Google Play, iOS and Web that are easy to pick up and full of surprises. One more round?",
+    "about": "TuCu Studio makes games that are easy to pick up and full of surprises. One more round? Born from the simple question 'what should we all play tonight?', we craft original titles across mobile, web and big screens built for instant fun, responsive tactile controls and real connection."
   }
 }

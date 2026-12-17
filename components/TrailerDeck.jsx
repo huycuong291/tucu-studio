@@ -79,8 +79,20 @@ export default function TrailerDeck({ trailers = [], lang = "vi", standaloneSect
     a.orientation === b.orientation ? 0 : a.orientation === "landscape" ? -1 : 1,
   );
 
+  const hasTwoMixed =
+    ordered.length === 2 && ordered[0].orientation === "landscape" && ordered[1].orientation === "portrait";
+
   const grid = (
-    <div className="trailer-deck" style={ordered.length === 1 ? { gridTemplateColumns: "1fr" } : undefined}>
+    <div
+      className="trailer-deck"
+      style={
+        ordered.length === 1
+          ? { gridTemplateColumns: "1fr" }
+          : hasTwoMixed
+            ? undefined
+            : { gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))" }
+      }
+    >
       {ordered.map((t, idx) => (
         <TrailerCard key={t.file || t.youtube || idx} trailer={t} lang={lang} />
       ))}

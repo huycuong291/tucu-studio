@@ -146,8 +146,19 @@ export default function HomeView({ lang = "vi" }) {
         />
       )}
 
-      {/* 5. TRAILER CINEMA DECK */}
-      <TrailerDeck trailers={allTrailers} lang={lang} />
+      {/* 5. TRAILER CINEMA DECK + OFFICIAL STUDIO INTRO BUMPER */}
+      <TrailerDeck
+        trailers={[
+          {
+            file: "/brand-kit/02-Intro/Co-tieng/TuCu-Studio-Intro-Sound-1920x1080.mp4",
+            poster: "/brand-kit/02-Intro/Anh-cho/TuCu-Studio-Splash-1920x1080.png",
+            orientation: "landscape",
+            title: lang === "en" ? "TuCu Studio — Official 60fps Game Intro" : "TuCu Studio — Intro mở đầu game 60fps",
+          },
+          ...allTrailers,
+        ]}
+        lang={lang}
+      />
 
       {/* 6. STUDIO PILLARS */}
       <section className="section section-divider">

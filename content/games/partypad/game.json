@@ -16,6 +16,7 @@
     "ios"
   ],
   "players": "1–15",
+  "packageId": "fun.partypad.app",
   "releaseDate": "2026-12-01",
   "links": {
     "play": "https://partypad.fun",

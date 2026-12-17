@@ -9,6 +9,7 @@ export default function Footer({ lang = "vi" }) {
   const games = getGames(lang);
   const socials = Object.entries(studio.socials || {}).filter(([, url]) => Boolean(url));
   const year = new Date().getFullYear();
+  const isEn = lang === "en";
 
   return (
     <footer className="site-footer">
@@ -18,10 +19,10 @@ export default function Footer({ lang = "vi" }) {
             <Link href={prefixHref(lang, "/")} aria-label="TuCu Studio">
               <img src="/brand/tucu-logo.svg" alt="TuCu Studio" className="footer-logo" width="196" height="40" />
             </Link>
-            <p className="footer-tagline">{copy.tagline}</p>
+            <p className="footer-tagline">{studio[lang]?.tagline || copy.tagline}</p>
             {studio.email && (
               <p className="footer-tagline" style={{ marginTop: 10 }}>
-                <a href={`mailto:${studio.email}`} style={{ color: "var(--dot)" }}>
+                <a href={`mailto:${studio.email}`} style={{ color: "var(--dot)", fontWeight: 600 }}>
                   {studio.email}
                 </a>
               </p>
@@ -39,12 +40,6 @@ export default function Footer({ lang = "vi" }) {
                   <Link href={prefixHref(lang, `/games/${g.slug}/`)}>{g.title}</Link>
                 </li>
               ))}
-            </ul>
-          </div>
-
-          <div>
-            <h2 className="footer-col-title">{copy.colStudio}</h2>
-            <ul className="footer-list">
               <li>
                 <Link href={prefixHref(lang, "/news/")}>{nav.news}</Link>
               </li>
@@ -54,13 +49,37 @@ export default function Footer({ lang = "vi" }) {
               <li>
                 <Link href={prefixHref(lang, "/press/")}>{nav.press}</Link>
               </li>
-              {socials.map(([key, url]) => (
-                <li key={key}>
-                  <a href={url} target="_blank" rel="noopener noreferrer">
-                    {key[0].toUpperCase() + key.slice(1)}
-                  </a>
-                </li>
-              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="footer-col-title">
+              {isEn ? "Legal & Google Play" : "Pháp lý & CH Play"}
+            </h2>
+            <ul className="footer-list">
+              <li>
+                <Link href={prefixHref(lang, "/privacy/")}>
+                  {isEn ? "Privacy Policy" : "Chính sách quyền riêng tư"}
+                </Link>
+              </li>
+              <li>
+                <Link href={prefixHref(lang, "/data-deletion/")}>
+                  {isEn ? "Account & Data Deletion" : "Xóa tài khoản & Dữ liệu"}
+                </Link>
+              </li>
+              <li>
+                <Link href={prefixHref(lang, "/terms/")}>
+                  {isEn ? "Terms of Service" : "Điều khoản dịch vụ"}
+                </Link>
+              </li>
+              <li>
+                <Link href={prefixHref(lang, "/support/")}>
+                  {isEn ? "Developer Support" : "Hỗ trợ & Liên hệ"}
+                </Link>
+              </li>
+              <li>
+                <a href="/app-ads.txt">app-ads.txt</a>
+              </li>
             </ul>
           </div>
 
@@ -73,6 +92,13 @@ export default function Footer({ lang = "vi" }) {
               <li>
                 <Link href="/en/">English (EN)</Link>
               </li>
+              {socials.map(([key, url]) => (
+                <li key={key}>
+                  <a href={url} target="_blank" rel="noopener noreferrer">
+                    {key[0].toUpperCase() + key.slice(1)}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
