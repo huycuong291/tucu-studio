@@ -194,7 +194,7 @@ export default function PressView({ lang = "vi" }) {
                 />
               </div>
               <div className="press-asset-body">
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
                   <strong style={{ color: "var(--white)" }}>
                     {isEn ? "Developer Icon" : "Biểu tượng Nhà phát triển"}
                   </strong>
@@ -220,7 +220,7 @@ export default function PressView({ lang = "vi" }) {
                 />
               </div>
               <div className="press-asset-body">
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
                   <strong style={{ color: "var(--white)" }}>
                     {isEn ? "Developer Header Cover" : "Ảnh bìa Hồ sơ Google Play"}
                   </strong>
@@ -456,6 +456,7 @@ export default function PressView({ lang = "vi" }) {
                       key={row.en}
                       style={{
                         display: "flex",
+                        flexWrap: "wrap",
                         alignItems: "center",
                         justifyContent: "space-between",
                         gap: 8,

@@ -52,7 +52,9 @@ export default function DataDeletionForm({ email = "huycuong2912001@gmail.com", 
               background: "var(--surface-2)",
               color: "var(--white)",
               border: "1px solid var(--line-strong)",
-              font: "inherit",
+              fontFamily: "inherit",
+              fontSize: "1rem",
+              width: "100%",
             }}
           >
             {games.map((g) => (
@@ -80,7 +82,9 @@ export default function DataDeletionForm({ email = "huycuong2912001@gmail.com", 
               background: "var(--surface-2)",
               color: "var(--white)",
               border: "1px solid var(--line-strong)",
-              font: "inherit",
+              fontFamily: "inherit",
+              fontSize: "1rem",
+              width: "100%",
             }}
           />
         </label>
@@ -96,7 +100,9 @@ export default function DataDeletionForm({ email = "huycuong2912001@gmail.com", 
               background: "var(--surface-2)",
               color: "var(--white)",
               border: "1px solid var(--line-strong)",
-              font: "inherit",
+              fontFamily: "inherit",
+              fontSize: "1rem",
+              width: "100%",
             }}
           >
             <option value="full">

@@ -75,6 +75,17 @@ test("i18n path switching round-trips cleanly between VI and EN", () => {
   assert.equal(switchLangPath("/en/", "vi"), "/");
 });
 
+test("CSS grids never use bare 1fr tracks without minmax(0, ...) WebKit safeguard", () => {
+  for (const cssFile of ["tokens.css", "base.css", "diorama.css", "sections.css"]) {
+    const css = readFileSync(path.join(root, "styles", cssFile), "utf8");
+    assert.doesNotMatch(
+      css,
+      /grid-template-columns:\s*1fr\b/,
+      `styles/${cssFile} contains bare "grid-template-columns: 1fr" (use minmax(0, 1fr) for iOS Safari safety)`,
+    );
+  }
+});
+
 function walkHtml(dir, list = []) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);

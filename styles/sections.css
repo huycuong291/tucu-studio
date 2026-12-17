@@ -267,6 +267,41 @@ html[data-theme="light"] .hero-screen-hud {
   .hero-layout {
     grid-template-columns: minmax(0, 1fr);
   }
+  .hero-sub {
+    max-width: 680px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 26px 0 40px;
+  }
+  .hero-brand-lockup {
+    gap: 10px;
+    padding: 6px 12px 6px 8px;
+    margin-bottom: 16px;
+  }
+  .hero-brand-lockup .eyebrow {
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+  }
+  .hero-ctas .btn {
+    flex: 1 1 100%;
+  }
+  .hero-showcase {
+    padding: 10px;
+    border-radius: var(--r-lg);
+  }
+  .hero-screen {
+    border-radius: calc(var(--r-lg) - 6px);
+  }
+  .hero-screen-hud {
+    padding: 14px;
+    border-radius: calc(var(--r-lg) - 6px);
+  }
+  .hero-mini-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* 2. STATS STRIP */
@@ -301,9 +336,29 @@ html[data-theme="light"] .hero-screen-hud {
   font-weight: 600;
   color: var(--muted);
 }
-@media (max-width: 780px) {
+@media (max-width: 860px) {
   .stats-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+@media (max-width: 480px) {
+  .stats-strip {
+    padding-block: 18px;
+  }
+  .stat-item {
+    padding: 12px 14px;
+  }
+  .stat-value {
+    font-size: 1.38rem;
+  }
+  .stat-label {
+    font-size: 0.78rem;
+  }
+}
+@media (max-width: 340px) {
+  .stats-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -434,7 +489,9 @@ html[data-theme="light"] .pipeline-card {
   aspect-ratio: 16 / 9;
 }
 .trailer-stage[data-orientation="portrait"] {
-  min-height: 380px;
+  min-height: 340px;
+  max-height: min(72vh, 520px);
+  max-height: min(72dvh, 520px);
 }
 .trailer-stage video,
 .trailer-stage iframe {
@@ -505,9 +562,17 @@ html[data-theme="light"] .pipeline-card {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
 }
-@media (max-width: 860px) {
+@media (max-width: 960px) {
+  .pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 620px) {
   .pillars-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .pillar-card {
+    padding: 22px 20px;
   }
 }
 .pillar-card {
@@ -634,6 +699,15 @@ html[data-theme="light"] .cta-band {
     radial-gradient(460px circle at 10% 90%, rgba(124, 108, 255, 0.12), transparent 68%),
     linear-gradient(145deg, #ffffff, #f3efe2);
 }
+@media (max-width: 560px) {
+  .cta-band {
+    padding: 24px 20px;
+    border-radius: var(--r-lg);
+  }
+  .cta-band .btn {
+    flex: 1 1 100%;
+  }
+}
 
 /* 9. GAME DETAIL PAGE */
 .game-hero {
@@ -700,10 +774,11 @@ html[data-theme="light"] .game-hero-bg::after {
 .game-hero-title {
   margin: 14px 0 0;
   font-family: var(--font-display);
-  font-size: clamp(2.1rem, 4.4vw, 3.4rem);
+  font-size: clamp(1.75rem, 4.4vw, 3.4rem);
   font-weight: 900;
-  line-height: 1.1;
+  line-height: 1.12;
   color: var(--white);
+  overflow-wrap: break-word;
 }
 .game-hero-tagline {
   margin: 14px 0 0;
@@ -722,6 +797,11 @@ html[data-theme="light"] .game-hero-bg::after {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+}
+@media (max-width: 480px) {
+  .game-cta-row .btn {
+    flex: 1 1 100%;
+  }
 }
 .game-ext-note {
   margin: 10px 0 0;
@@ -744,8 +824,13 @@ html[data-theme="light"] .game-hero-bg::after {
 .game-facts-bar {
   margin-top: 16px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
+}
+@media (max-width: 520px) {
+  .game-facts-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 .game-fact-box {
   padding: 12px 14px;
@@ -809,7 +894,7 @@ html[data-theme="light"] .game-hero-bg::after {
   backdrop-filter: blur(14px);
   display: grid;
   place-items: center;
-  padding: 24px;
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
 }
 .lightbox-inner {
   max-width: 1080px;
@@ -817,7 +902,8 @@ html[data-theme="light"] .game-hero-bg::after {
 }
 .lightbox-inner img {
   width: 100%;
-  max-height: 78vh;
+  max-height: 74vh;
+  max-height: 74dvh;
   object-fit: contain;
   border-radius: var(--r-lg);
   border: 1px solid var(--line-strong);
@@ -825,9 +911,10 @@ html[data-theme="light"] .game-hero-bg::after {
 .lightbox-bar {
   margin-top: 12px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
 }
 
 /* 10. ABOUT & PRESS PAGES */
@@ -889,6 +976,18 @@ html[data-theme="light"] .game-hero-bg::after {
   color: var(--white);
   text-align: right;
   overflow-wrap: anywhere;
+}
+@media (max-width: 440px) {
+  .spec-card {
+    padding: 18px;
+  }
+  .spec-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .spec-row dd {
+    text-align: left;
+  }
 }
 
 .timeline {

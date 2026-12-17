@@ -124,21 +124,29 @@ html[data-theme="light"] .diorama-card:focus-within {
   right: 10px;
   z-index: 2;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
   transform: translateZ(26px);
 }
 
 .diorama-players-chip {
+  max-width: 66%;
   padding: 4px 10px;
   border-radius: var(--r-pill);
-  font-size: 0.73rem;
+  font-size: 0.72rem;
   font-weight: 700;
   color: #ffffff;
   background: rgba(8, 8, 12, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(8px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.diorama-badges > .diorama-players-chip:last-child {
+  flex-shrink: 0;
+  max-width: none;
 }
 
 .diorama-body {
@@ -241,4 +249,30 @@ html[data-theme="light"] .diorama-genre {
   color: var(--text);
   background: rgba(128, 128, 145, 0.09);
   border: 1px solid var(--line);
+}
+
+/* On touch screens without hover tilt, flatten 3D Z-layers for razor-sharp Retina text and zero perspective bleed */
+@media (hover: none), (pointer: coarse) {
+  .diorama-stage {
+    perspective: none;
+  }
+  .diorama-card {
+    transform-style: flat;
+    transform: none !important;
+    will-change: auto;
+  }
+  .diorama-media,
+  .diorama-badges,
+  .diorama-body {
+    transform: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .diorama-body {
+    padding: 15px 16px 16px;
+  }
+  .diorama-actions .btn {
+    flex: 1 1 100%;
+  }
 }
