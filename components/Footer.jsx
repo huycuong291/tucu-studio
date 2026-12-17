@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo.jsx";
 import { getGames, getStudio } from "@/lib/content.mjs";
 import { UI, prefixHref } from "@/lib/i18n.mjs";
 
@@ -17,12 +18,12 @@ export default function Footer({ lang = "vi" }) {
         <div className="footer-grid">
           <div>
             <Link href={prefixHref(lang, "/")} aria-label="TuCu Studio">
-              <img src="/brand/tucu-logo.svg" alt="TuCu Studio" className="footer-logo" width="196" height="40" />
+              <BrandLogo className="footer-logo" width={196} height={40} />
             </Link>
             <p className="footer-tagline">{studio[lang]?.tagline || copy.tagline}</p>
             {studio.email && (
               <p className="footer-tagline" style={{ marginTop: 10 }}>
-                <a href={`mailto:${studio.email}`} style={{ color: "var(--dot)", fontWeight: 600 }}>
+                <a href={`mailto:${studio.email}`} style={{ color: "var(--dot-text)", fontWeight: 600 }}>
                   {studio.email}
                 </a>
               </p>

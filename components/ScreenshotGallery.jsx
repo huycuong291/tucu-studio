@@ -54,7 +54,7 @@ export default function ScreenshotGallery({ screenshots = [], lang = "vi" }) {
           <div className="lightbox-inner" onClick={(e) => e.stopPropagation()}>
             <img src={active.src} alt={active.caption || ""} />
             <div className="lightbox-bar">
-              <span style={{ fontWeight: 700, color: "var(--white)" }}>
+              <span style={{ fontWeight: 700, color: "#ffffff" }}>
                 {active.caption} ({openIdx + 1}/{screenshots.length})
               </span>
               <div style={{ display: "flex", gap: 8 }}>

@@ -120,7 +120,7 @@ export default function GameDetailView({ game, lang = "vi" }) {
                 </span>
               ))}
               {game.packageId && (
-                <span className="chip" style={{ color: "var(--dot)", borderColor: "var(--line-dot)" }}>
+                <span className="chip" style={{ color: "var(--dot-text)", borderColor: "var(--line-dot)" }}>
                   ID: {game.packageId}
                 </span>
               )}

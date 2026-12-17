@@ -20,7 +20,7 @@ export default function CopyTextButton({ text, label = "Copy", copiedLabel = "Co
       type="button"
       className="btn btn-ghost btn-sm"
       onClick={onCopy}
-      style={copied ? { borderColor: "var(--dot)", color: "var(--dot)" } : undefined}
+      style={copied ? { borderColor: "var(--line-dot)", color: "var(--dot-text)" } : undefined}
     >
       {copied ? copiedLabel : label}
     </button>

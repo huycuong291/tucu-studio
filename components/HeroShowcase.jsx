@@ -46,7 +46,7 @@ export default function HeroShowcase({ slides = [], lang = "vi" }) {
 
       <div className="hero-screen-hud">
         <div className="hero-hud-copy">
-          <div className="diorama-genre" style={{ color: "var(--dot)" }}>
+          <div className="diorama-genre" style={{ color: "var(--dot-text)" }}>
             {current.kicker}
           </div>
           <h2 className="hero-game-name">{current.title}</h2>

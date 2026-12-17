@@ -1,5 +1,5 @@
 :root {
-  /* Official TuCu Studio Brand Palette (derived from logo-official.png) */
+  /* Official TuCu Studio Brand Palette — Dark Theme ("Midnight Obsidian", default) */
   --ink: #050505;
   --ink-elev: #0b0b0f;
   --surface: #111117;
@@ -20,6 +20,7 @@
   --dot: #ffd433;
   --dot-hover: #ffe063;
   --dot-deep: #e0b200;
+  --dot-text: #ffd433;
   --dot-ink: #070707;
   --dot-glow: rgba(255, 212, 51, 0.28);
   --dot-soft: rgba(255, 212, 51, 0.11);
@@ -58,4 +59,39 @@
   /* Elevation */
   --shadow-card: 0 18px 44px -16px rgba(0, 0, 0, 0.78), 0 2px 0 0 rgba(255, 255, 255, 0.05) inset;
   --shadow-dot: 0 10px 30px -6px rgba(255, 212, 51, 0.42);
+}
+
+/* Official TuCu Studio Light Theme ("Daylight Studio") */
+html[data-theme="light"] {
+  --ink: #f7f6f2;
+  --ink-elev: #eeece4;
+  --surface: #ffffff;
+  --surface-2: #f3f1ea;
+  --surface-3: #e7e4da;
+  --glass: rgba(247, 246, 242, 0.86);
+
+  --line: rgba(17, 17, 24, 0.1);
+  --line-strong: rgba(17, 17, 24, 0.2);
+  --line-dot: rgba(180, 130, 0, 0.42);
+
+  --white: #111116;
+  --text: #1c1c24;
+  --muted: #555566;
+  --dim: #737385;
+
+  --dot: #ffd433;
+  --dot-hover: #f6c40f;
+  --dot-deep: #d6a400;
+  --dot-text: #996800;
+  --dot-ink: #070707;
+  --dot-glow: rgba(218, 165, 0, 0.26);
+  --dot-soft: rgba(255, 212, 51, 0.24);
+
+  --live: #059669;
+  --early: #0284c7;
+  --soon: #9c6a00;
+  --dev: #7c3aed;
+
+  --shadow-card: 0 16px 38px -16px rgba(17, 17, 28, 0.13), 0 1px 0 0 rgba(255, 255, 255, 0.9) inset;
+  --shadow-dot: 0 10px 26px -6px rgba(210, 158, 0, 0.36);
 }

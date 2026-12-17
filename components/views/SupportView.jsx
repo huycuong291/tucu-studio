@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo.jsx";
 import SiteShell from "@/components/SiteShell.jsx";
 import { IconArrowRight, IconExternal } from "@/components/Icons.jsx";
 import { getGames, getStudio } from "@/lib/content.mjs";
@@ -73,7 +74,7 @@ export default function SupportView({ lang = "vi" }) {
                     <div>
                       <strong style={{ fontSize: "1.18rem", color: "var(--white)" }}>{g.title}</strong>
                       {g.packageId && (
-                        <div style={{ fontSize: "0.8rem", color: "var(--dot)", marginTop: 2 }}>
+                        <div style={{ fontSize: "0.8rem", color: "var(--dot-text)", marginTop: 2 }}>
                           Package ID: <code>{g.packageId}</code>
                         </div>
                       )}
@@ -132,11 +133,7 @@ export default function SupportView({ lang = "vi" }) {
           </div>
 
           <aside className="spec-card">
-            <img
-              src="/brand/tucu-logo.svg"
-              alt="TuCu Studio"
-              style={{ height: 40, width: "auto", marginBottom: 20 }}
-            />
+            <BrandLogo style={{ height: 40, width: "auto", marginBottom: 20 }} />
             <h2 className="footer-col-title">
               {isEn ? "OFFICIAL DEVELOPER CONTACT" : "LIÊN HỆ NHÀ PHÁT TRIỂN"}
             </h2>
@@ -148,7 +145,7 @@ export default function SupportView({ lang = "vi" }) {
               <div className="spec-row">
                 <dt>{isEn ? "Support Email" : "Email hỗ trợ"}</dt>
                 <dd>
-                  <a href={`mailto:${email}`} style={{ color: "var(--dot)" }}>
+                  <a href={`mailto:${email}`} style={{ color: "var(--dot-text)" }}>
                     {email}
                   </a>
                 </dd>
@@ -160,7 +157,7 @@ export default function SupportView({ lang = "vi" }) {
               <div className="spec-row">
                 <dt>app-ads.txt</dt>
                 <dd>
-                  <a href="/app-ads.txt" style={{ color: "var(--dot)" }}>
+                  <a href="/app-ads.txt" style={{ color: "var(--dot-text)" }}>
                     /app-ads.txt
                   </a>
                 </dd>

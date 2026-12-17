@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo.jsx";
 import SiteShell from "@/components/SiteShell.jsx";
 import { getStudio } from "@/lib/content.mjs";
 import { UI, prefixHref } from "@/lib/i18n.mjs";
@@ -43,11 +44,7 @@ export default function AboutView({ lang = "vi" }) {
           </div>
 
           <aside className="spec-card">
-            <img
-              src="/brand/tucu-logo.svg"
-              alt="TuCu Studio"
-              style={{ height: 42, width: "auto", marginBottom: 22 }}
-            />
+            <BrandLogo style={{ height: 42, width: "auto", marginBottom: 22 }} />
             <h2 className="footer-col-title">{copy.specsTitle}</h2>
             <dl className="spec-dl">
               {copy.specs.map(([dt, dd]) => (
@@ -60,7 +57,7 @@ export default function AboutView({ lang = "vi" }) {
                 <div className="spec-row">
                   <dt>Email</dt>
                   <dd>
-                    <a href={`mailto:${studio.email}`} style={{ color: "var(--dot)" }}>
+                    <a href={`mailto:${studio.email}`} style={{ color: "var(--dot-text)" }}>
                       {studio.email}
                     </a>
                   </dd>

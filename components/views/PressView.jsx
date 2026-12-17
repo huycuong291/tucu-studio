@@ -279,7 +279,7 @@ export default function PressView({ lang = "vi" }) {
                     }}
                   >
                     <div>
-                      <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.78rem", fontWeight: 700, color: "var(--dot)" }}>
+                      <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.78rem", fontWeight: 700, color: "var(--dot-text)" }}>
                         <span>{item.label}</span>
                         <span>{item.text.length}/140</span>
                       </div>
@@ -472,7 +472,7 @@ export default function PressView({ lang = "vi" }) {
                             href={href}
                             download
                             className="chip"
-                            style={{ color: "var(--dot)", borderColor: "var(--line-dot)" }}
+                            style={{ color: "var(--dot-text)", borderColor: "var(--line-dot)" }}
                           >
                             {label}
                           </a>
@@ -532,7 +532,7 @@ export default function PressView({ lang = "vi" }) {
                 <div className="spec-row">
                   <dt>Email</dt>
                   <dd>
-                    <a href={`mailto:${studio.email}`} style={{ color: "var(--dot)" }}>
+                    <a href={`mailto:${studio.email}`} style={{ color: "var(--dot-text)" }}>
                       {studio.email}
                     </a>
                   </dd>

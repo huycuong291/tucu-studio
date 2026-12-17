@@ -5,17 +5,26 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { UI, prefixHref, switchLangPath } from "@/lib/i18n.mjs";
 import { isSoundEnabled, playStudioSfx, setSoundEnabled, subscribeSound } from "@/lib/studio-sound.js";
-import { IconMenu, IconSound } from "./Icons.jsx";
+import { getTheme, subscribeTheme, toggleTheme } from "@/lib/studio-theme.js";
+import BrandLogo from "./BrandLogo.jsx";
+import { IconMenu, IconSound, IconTheme } from "./Icons.jsx";
 
 export default function Nav({ lang = "vi" }) {
   const copy = UI[lang];
   const pathname = usePathname() || (lang === "en" ? "/en/" : "/");
   const [sound, setSound] = useState(false);
+  const [theme, setThemeState] = useState("dark");
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     setSound(isSoundEnabled());
-    return subscribeSound(setSound);
+    setThemeState(getTheme());
+    const unsubSound = subscribeSound(setSound);
+    const unsubTheme = subscribeTheme(setThemeState);
+    return () => {
+      unsubSound();
+      unsubTheme();
+    };
   }, []);
 
   useEffect(() => {
@@ -43,6 +52,8 @@ export default function Nav({ lang = "vi" }) {
   const cleanPath = pathname.startsWith("/en/") ? pathname.slice(3) || "/" : pathname === "/en" ? "/" : pathname;
   const altLang = lang === "en" ? "vi" : "en";
   const altHref = switchLangPath(pathname, altLang);
+  const isLight = theme === "light";
+  const themeLabel = isLight ? copy.nav.themeToDark : copy.nav.themeToLight;
 
   return (
     <>
@@ -57,7 +68,7 @@ export default function Nav({ lang = "vi" }) {
             aria-label="TuCu Studio"
             onClick={() => playStudioSfx("tap")}
           >
-            <img src="/brand/tucu-logo.svg" alt="TuCu Studio" className="nav-logo-svg" width="168" height="34" />
+            <BrandLogo className="nav-logo-svg" width={168} height={34} />
           </Link>
 
           <nav className="nav-links" aria-label="Primary">
@@ -79,6 +90,21 @@ export default function Nav({ lang = "vi" }) {
           </nav>
 
           <div className="nav-actions">
+            <button
+              type="button"
+              className="icon-pill"
+              data-on={isLight ? "true" : "false"}
+              aria-pressed={isLight}
+              aria-label={themeLabel}
+              title={themeLabel}
+              onClick={() => {
+                playStudioSfx("filter");
+                toggleTheme();
+              }}
+            >
+              <IconTheme light={isLight} />
+            </button>
+
             <button
               type="button"
               className="icon-pill"
